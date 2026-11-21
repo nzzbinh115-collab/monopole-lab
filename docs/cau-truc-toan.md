@@ -18,3 +18,9 @@ Bình muốn app không chỉ hiện hiện tượng và con số kết quả, m
 - Với lượng tử hoá Dirac: hiện tỉ số eg/(ħ/2) và khoảng cách tới số nguyên n gần nhất, thay vì chỉ báo "thoả/không thoả".
 - Khi thêm hạt dò sau này: hiện phân tích vectơ (vị trí, vận tốc, lực) theo cơ sở tại điểm xét, theo tinh thần ảnh vectơ cơ sở.
 - Khi thêm vật chất sau này: hiện dE/dx và năng lượng còn lại theo quãng đường, vẫn theo mẫu công thức → thay số → đối chiếu.
+
+## Cốt lõi và hướng mở rộng (Bình nói thêm ngày 21/11/2026)
+
+Bình nói rõ: cốt lõi mình muốn chính là phần cấu trúc toán, monopole chỉ là hiện tượng đầu tiên. Vì vậy lớp cấu trúc toán nên được xây như một khuôn dùng lại được — mỗi hiện tượng đưa vào app đều đi qua cùng một khuôn: công thức tổng quát kèm hình hình học → thay số cụ thể đang chạy → đối chiếu gần đúng/dự đoán với giá trị thật.
+
+Hướng mở rộng sau này (ứng viên, chưa chốt thứ tự): các hiện tượng khác mà Bình học tới, miễn là chúng có cấu trúc toán nhìn thấy được theo khuôn trên — ví dụ trường của điện tích điểm đặt cạnh trường monopole để so cấu trúc, hạt mang điện chuyển động trong trường monopole, hay hai miền Wu–Yang. Phạm vi v0.1 không đổi: vẫn chỉ một monopole trong chân không, phần mở rộng để dành cho các giai đoạn sau của dự án.
