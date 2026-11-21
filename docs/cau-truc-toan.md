@@ -2,8 +2,8 @@
 
 Bình muốn app không chỉ hiện hiện tượng và con số kết quả, mà hiện cả cấu trúc toán đứng sau hiện tượng. Hai ảnh tham khảo Bình lụm trên mạng (kênh matheorems, đã lưu kèm trong thư mục này):
 
-- `tham-khao-vi-phan-taylor.jpg`: mặt cong + mặt phẳng tiếp tuyến; công thức tổng quát ở trên, bên dưới là thay số cụ thể vào ma trận/vectơ, rồi so kết quả gần đúng tuyến tính df(v) với thay đổi thật Δf kèm sai lệch.
-- `tham-khao-vector-co-so-metric.jpg`: mặt cong tham số; vectơ cơ sở sinh ra từ đạo hàm riêng e_i = ∂y/∂x_i, một vectơ bất kỳ phân tích theo cơ sở đó, và metric g_ij = e_i · e_j hiện thành ma trận số cụ thể.
+- `Screenshot_2026-11-21-11-13-19-51_a23b203fd3aafc6dcb84e438dda678b6.jpg`: mặt cong + mặt phẳng tiếp tuyến; công thức tổng quát ở trên, bên dưới là thay số cụ thể vào ma trận/vectơ, rồi so kết quả gần đúng tuyến tính df(v) với thay đổi thật Δf kèm sai lệch.
+- `Screenshot_2026-11-19-18-21-40-83_a23b203fd3aafc6dcb84e438dda678b6.jpg`: mặt cong tham số; vectơ cơ sở sinh ra từ đạo hàm riêng e_i = ∂y/∂x_i, một vectơ bất kỳ phân tích theo cơ sở đó, và metric g_ij = e_i · e_j hiện thành ma trận số cụ thể.
 
 ## Mẫu số chung của hai ảnh
 

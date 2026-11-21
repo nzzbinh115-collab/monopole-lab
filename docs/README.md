@@ -9,9 +9,9 @@ Thư mục này là bộ hồ sơ thiết kế của app desktop mô phỏng đ�
 - `cau-truc-toan.md` — ý thiết kế chốt ngày 21/11/2026: app phải hiện cả cấu trúc toán của hiện tượng (công thức tổng quát kèm hình, thay số cụ thể, đối chiếu gần đúng với giá trị thật), theo hai ảnh tham khảo kênh matheorems.
 - `genesis-thuc-te.md` — ghi chú kiểm chứng về app Genesis (cảm hứng giao diện): repo của họ chỉ chứa bản phát hành, phần mềm độc quyền, mã nguồn giữ riêng; chỉ học được ở mức quan sát bên ngoài.
 
-## Chưa có trong repo
+## Ảnh tham khảo
 
-Hai ảnh tham khảo được nhắc trong `cau-truc-toan.md` (`tham-khao-vi-phan-taylor.jpg`, `tham-khao-vector-co-so-metric.jpg`) là file nhị phân nên chưa đẩy qua kênh này được; cần tải lên thủ công qua web GitHub vào đúng thư mục `docs/` với đúng tên file trên.
+Hai ảnh tham khảo được nhắc trong `cau-truc-toan.md` đã có trong thư mục này (Bình tải lên qua web GitHub ngày 21/11/2026, commit `877e926`): ảnh vi phân/Taylor là `Screenshot_2026-11-21-11-13-19-51_a23b203fd3aafc6dcb84e438dda678b6.jpg`, ảnh vectơ cơ sở/metric là `Screenshot_2026-11-19-18-21-40-83_a23b203fd3aafc6dcb84e438dda678b6.jpg`.
 
 ## Lưu ý tên gọi
 
