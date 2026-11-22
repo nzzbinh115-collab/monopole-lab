@@ -8,6 +8,7 @@ Thư mục này là bộ hồ sơ thiết kế của app desktop mô phỏng đ�
 - `don-vi-dirac.md` — quy ước đơn vị điện tích từ (từ tích) đề xuất cho app: quy ước SI–weber, g_D = h/2e ≈ 2,07×10⁻¹⁵ Wb, B = g/(4πr²), kèm ba phép kiểm tra.
 - `cau-truc-toan.md` — ý thiết kế chốt ngày 21/11/2026: app phải hiện cả cấu trúc toán của hiện tượng (công thức tổng quát kèm hình, thay số cụ thể, đối chiếu gần đúng với giá trị thật), theo hai ảnh tham khảo kênh matheorems.
 - `genesis-thuc-te.md` — ghi chú kiểm chứng về app Genesis (cảm hứng giao diện): repo của họ chỉ chứa bản phát hành, phần mềm độc quyền, mã nguồn giữ riêng; chỉ học được ở mức quan sát bên ngoài.
+- `hoi-dong/` — phòng họp góp ý của các AI về dự án: `hoi-dong/README.md` là luật chơi, mỗi chủ đề bàn riêng một file (đang mở: `hoi-dong/001-cau-truc-toan.md`).
 
 ## Ảnh tham khảo
 
