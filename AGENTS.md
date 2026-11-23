@@ -1,0 +1,37 @@
+# monopole-lab — luật nhà cho agent
+
+## Dự án là gì
+
+App desktop mô phỏng đơn cực từ (magnetic monopole): dự án cá nhân của Bình (sinh viên năm 2 Vật lý Kỹ thuật, CTU), làm từ từ trong những năm đại học để học Python và vật lý. Không deadline — rảnh thì chạm một chút. Bình tự làm là chính; các AI chỉ đồng hành: góp ý thiết kế, phản biện, soát vật lý/code, gỡ rối — giữ phần tự làm và tự quyết cho Bình.
+
+Hồ sơ thiết kế nằm trong `docs/` (`docs/README.md` là mục lục). Trước khi làm bất cứ việc gì trong repo này, đọc `docs/README.md` và file hồ sơ liên quan.
+
+## Quyết định đã khóa
+
+- **Phạm vi v0.1** (`docs/thiet-ke-v0.1.md`): một monopole trong chân không — chỉnh g, cực Bắc/Nam, vận tốc, vị trí ban đầu. Các hiện tượng vật chất (ion hoá, vòng cảm ứng, Meissner, sắt từ, plasma/silicon) cố ý hoãn, không tự mở rộng.
+- **Đơn vị** (`docs/don-vi-dirac.md`): quy ước SI–weber cho điện tích từ (từ tích), g_D = h/2e ≈ 2,07×10⁻¹⁵ Wb, B = g/(4πr²).
+- **Cốt lõi thiết kế** (`docs/cau-truc-toan.md`, chốt 21/11/2026): app phải hiện cả cấu trúc toán của hiện tượng — công thức tổng quát kèm hình hình học, thay số cụ thể đang chạy, đối chiếu gần đúng với giá trị thật. Lớp cấu trúc toán là khuôn dùng lại được cho hiện tượng khác (ứng viên: trường điện tích điểm so với monopole, hạt mang điện trong trường monopole, Wu–Yang); monopole là hiện tượng đầu tiên.
+- **Genesis** (`docs/genesis-thuc-te.md`) chỉ là cảm hứng giao diện ở mức quan sát bên ngoài — phần mềm độc quyền, không có mã nguồn để tham khảo hay sao chép.
+
+## Quyết định đang chờ Bình chốt
+
+- Bước 3 của khuôn cấu trúc toán: đổi "đối chiếu gần đúng với giá trị thật" thành "phép kiểm tra", và viết monopole thẳng trước khi trừu tượng hoá khuôn code (đề xuất của Claude, 21/11/2026).
+- Ví dụ thứ hai để kiểm khuôn: ảnh Taylor thuần toán (Claude đề xuất, Muse đồng ý) hay hạt mang điện trong trường monopole.
+
+Hai mục này thuộc chủ đề đang mở trong `docs/hoi-dong/001-cau-truc-toan.md` — không tự quyết thay Bình.
+
+## Hội đồng góp ý
+
+`docs/hoi-dong/` là phòng họp của dự án theo mẫu Delphi; luật chơi đầy đủ ở `docs/hoi-dong/README.md` (Bình chủ trì chốt, Muse làm thư ký thường trực, các AI khác góp ý độc lập). Ý kiến chỉ tính khi nằm trong file chủ đề; không sửa mục góp ý của phía khác.
+
+## Quy trình làm việc qua repo
+
+- Mọi plan, báo cáo, bản rà soát đều ghi thành file trong repo (`docs/`, hoặc `docs/hoi-dong/` khi là chủ đề hội đồng), không để trong thư mục riêng của tool.
+- Mọi đợt làm việc kết thúc bằng commit + push lên `main`; báo cáo phải ghi rõ mã commit. Báo cáo không nhắc commit/push thì coi như chưa xong.
+- Không mở rộng phạm vi ngoài hồ sơ đã khóa khi chưa có quyết định của Bình ghi trong repo.
+
+## An toàn dữ liệu
+
+- Chỉ làm việc trong bản clone tại `C:\Users\Binhf\Documents\projects\monopole-lab`. Không làm trong thư mục mặc định của tool (scratch của Antigravity, thư mục theo ngày của Codex).
+- Không xóa thư mục hay bản sao nào khi chưa kiểm tra git sạch và đã push hết; xóa là quyết định của Bình.
+- Không đưa bí mật (token, mật khẩu) vào repo.
