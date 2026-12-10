@@ -1,8 +1,8 @@
-# Thiết kế v0.1 — App mô phỏng đơn cực từ (bản nháp để Bình tự điền)
+# Thiết kế v0.1 — App mô phỏng đơn cực từ
 
-Ngày bắt đầu dự định: 2026-11-11. Đây là bản nháp thiết kế, không phải code và không phải app hoàn chỉnh. Bình tự quyết các chỗ còn trống; Muse chỉ soát và phản biện.
+Ngày bắt đầu dự định: 2026-11-11. Đây là hồ sơ thiết kế, không phải code và không phải app hoàn chỉnh. Phạm vi v0.1 và quy ước đơn vị đã khóa trong `AGENTS.md`; file này đồng bộ lại ngày 2026-12-10 sau khi Gemini rà soát hồ sơ. Còn hai quyết định mở ở mục dưới; Bình tự quyết, Muse chỉ soát và phản biện.
 
-## V0.1 làm gì — đề xuất, chưa chốt
+## V0.1 làm gì — phạm vi đã khóa trong AGENTS.md
 
 Một monopole duy nhất trong chân không. Người dùng chỉnh điện tích từ $g$, cực Bắc/Nam, vận tốc và vị trí ban đầu, rồi xem trường $\mathbf{B}$ và quỹ đạo của monopole.
 
@@ -12,11 +12,11 @@ Hiện tượng lõi của v0.1 chỉ là: trường của monopole hướng tâ
 
 Ion hoá khi xuyên vật chất, dòng cảm ứng trong vòng dò, hiệu ứng Meissner trong siêu dẫn, bẫy trong sắt từ, và plasma/silicon. Những thứ này từng nằm trong bản prototype Monopole Lab với năm môi trường; đưa vào v0.1 sẽ làm dự án phình ra trước khi lõi chạy đúng.
 
-## Ba quyết định Bình cần chốt trước khi viết code
+## Quyết định trước khi viết code
 
-1. V0.1 chỉ vẽ trường và quỹ đạo, hay thêm một hạt mang điện làm đầu dò để nhìn thấy lực? Thêm đầu dò thì thú vị hơn, nhưng cũng thêm một mắt xích vật lý cần kiểm tra.
-2. Đơn vị điện tích từ dùng gì — theo đơn vị Dirac $g_D$, và $g_D$ được định nghĩa thế nào trong app của Bình? Cần chốt định nghĩa này trước khi ghi bất kỳ con số trường nào.
-3. Giao diện đầu tiên là cửa sổ 2D đơn giản hay 3D? Đề xuất: 2D trước, vì lõi vật lý mới là phần cần kiểm tra ở v0.1.
+1. (Còn mở) V0.1 chỉ vẽ trường và quỹ đạo, hay thêm một hạt mang điện làm đầu dò để nhìn thấy lực? Thêm đầu dò thì thú vị hơn, nhưng cũng thêm một mắt xích vật lý cần kiểm tra.
+2. (Đã chốt) Đơn vị điện tích từ: quy ước SI–weber, $g_D = h/2e \approx 2{,}07\times10^{-15}\,\text{Wb}$, $B = g/(4\pi r^2)$. Chi tiết và giá trị kiểm tra ở `docs/don-vi-dirac.md`.
+3. (Còn mở) Giao diện đầu tiên là cửa sổ 2D đơn giản hay 3D? Đề xuất: 2D trước, vì lõi vật lý mới là phần cần kiểm tra ở v0.1.
 
 ## Tách lõi vật lý khỏi giao diện
 
@@ -29,9 +29,9 @@ Học từ Genesis: “Nothing is scripted. A Python physics engine moves time f
 - $|\mathbf{B}|$ tỉ lệ với $1/r^2$: tăng gấp đôi $r$ thì $|\mathbf{B}|$ còn một phần tư.
 - Thông lượng qua mặt cầu bao quanh monopole không đổi khi đổi bán kính.
 - Khi không có mất mát hay trường ngoài, động năng của monopole không đổi theo thời gian.
-- Điều kiện lượng tử hoá Dirac $eg = n\hbar/2$ được ghi rõ là giả định của mô hình, vì monopole chưa được tìm thấy trong thực nghiệm.
+- Điều kiện lượng tử hoá Dirac $eg = nh/2$ (dạng viết theo quy ước SI–weber đã chốt; dạng $eg = n\hbar/2$ thuộc quy ước Gauss/đơn vị tự nhiên) được ghi rõ là giả định của mô hình, vì monopole chưa được tìm thấy trong thực nghiệm.
 
-Lưu ý cần kiểm tra lại: bản prototype từng ghi trường tại 1 nm của monopole $1\,g_D$ khoảng 330 T. Con số này phụ thuộc vào định nghĩa $g_D$ đã chọn, nên đừng sao chép sang app của Bình trước khi tự tính lại từ $B = (\mu_0/4\pi)\, g/r^2$ với định nghĩa Bình đã chốt.
+Lưu ý con số 330 T: bản prototype ghi trường tại 1 nm của monopole $1\,g_D$ khoảng 330 T, đó là quy ước Gauss ($B = g/r^2$). App này dùng SI–weber, $B = g/(4\pi r^2)$, nên cùng monopole đó cho khoảng 165 T tại 1 nm. Đừng sao chép con số 330 sang app; giá trị kiểm tra đầy đủ ở `docs/don-vi-dirac.md`.
 
 ## Bước nhỏ đầu tiên, Bình tự làm
 

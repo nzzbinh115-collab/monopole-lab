@@ -1,8 +1,8 @@
-# Chốt đơn vị Dirac cho v0.1 — bảng đối chiếu để Bình tự chọn
+# Chốt đơn vị Dirac cho v0.1 — đã chốt SI–weber
 
 *Which definition of the Dirac unit should the app use?*
 
-Bản nháp v0.1 đã để trống định nghĩa $g_D$, và con số 330 T trong prototype Monopole Lab chưa gắn với một quy ước nào. Bảng này chỉ làm rõ các quy ước để Bình chốt một cái rồi dùng nhất quán trong cả app; nó không viết code thay Bình.
+Trạng thái: đã chốt quy ước SI–weber, ghi trong mục "Quyết định đã khóa" của `AGENTS.md`; file này đồng bộ lại ngày 2026-12-10 sau khi Gemini rà soát hồ sơ và chỉ ra chỗ lệch. Phần bảng đối chiếu bên dưới giữ làm hồ sơ lý do chọn; kết luận nằm ở mục cuối.
 
 ## Vì sao cùng một monopole lại có hai con số khác nhau
 
@@ -40,11 +40,11 @@ Các số này để Bình đối chiếu với hàm thuần mình tự viết, 
 
 Ba phép kiểm tra đi kèm: tăng gấp đôi $r$ thì $B$ còn một phần tư; thông lượng $4\pi r^2 B$ luôn bằng $2{,}07\times10^{-15}\,\text{Wb}$ dù đổi $r$; và $B$ phân kỳ khi $r \to 0$, nên trong app cần một giới hạn dưới cho $r$ hoặc một cách xử lý riêng tại điểm đặt monopole, thay vì để hàm chia cho 0.
 
-## Chỗ Bình điền khi đã chốt
+## Đã chốt (đồng bộ 2026-12-10)
 
-- Quy ước đã chọn: …
-- $g_D$ trong app (giá trị + đơn vị): …
-- Công thức $B$ dùng trong code: …
-- Ghi chú đặt cạnh hằng số trong code, để sau này không nhầm với prototype: …
+- Quy ước đã chọn: SI–weber (Wb).
+- $g_D$ trong app (giá trị + đơn vị): $g_D = h/2e \approx 2{,}07\times10^{-15}\,\text{Wb}$ với $n=1$; monopole tổng quát $g = n\,g_D$. Điều kiện lượng tử hoá viết là $eg = nh/2$.
+- Công thức $B$ dùng trong code: $B = g/(4\pi r^2)$, hướng tâm; thông lượng qua mặt cầu bao quanh monopole bằng đúng $g$.
+- Ghi chú đặt cạnh hằng số trong code, để sau này không nhầm với prototype: "SI–weber: $1\,g_D$ cho $B \approx 165\,\text{T}$ tại $1\,\text{nm}$; con số 330 T của prototype thuộc quy ước Gauss, không dùng ở đây."
 
 Nguồn đối chiếu: MoEDAL, “The search for the magnetic monopole” (https://moedal.web.cern.ch/node/512) ghi $g = n\hbar c/2e = ng_D$, $g_D = 68{,}5\,e$; và bài tổng quan về điều kiện Dirac trên Eur. Phys. J. C (https://link.springer.com/article/10.1140/epjc/s10052-023-11684-8) ghi $qg = n\hbar/2$. Các con số $B$ trong bảng trên do mình tính lại từ $h = 6{,}62607015\times10^{-34}\,\text{J·s}$ và $e = 1{,}602176634\times10^{-19}\,\text{C}$.

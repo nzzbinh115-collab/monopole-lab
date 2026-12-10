@@ -12,13 +12,13 @@ Hồ sơ thiết kế nằm trong `docs/` (`docs/README.md` là mục lục). Tr
 - **Đơn vị** (`docs/don-vi-dirac.md`): quy ước SI–weber cho điện tích từ (từ tích), g_D = h/2e ≈ 2,07×10⁻¹⁵ Wb, B = g/(4πr²).
 - **Cốt lõi thiết kế** (`docs/cau-truc-toan.md`, chốt 21/11/2026): app phải hiện cả cấu trúc toán của hiện tượng — công thức tổng quát kèm hình hình học, thay số cụ thể đang chạy, đối chiếu gần đúng với giá trị thật. Lớp cấu trúc toán là khuôn dùng lại được cho hiện tượng khác (ứng viên: trường điện tích điểm so với monopole, hạt mang điện trong trường monopole, Wu–Yang); monopole là hiện tượng đầu tiên.
 - **Genesis** (`docs/genesis-thuc-te.md`) chỉ là cảm hứng giao diện ở mức quan sát bên ngoài — phần mềm độc quyền, không có mã nguồn để tham khảo hay sao chép.
+- **Ví dụ thứ hai kiểm khuôn cấu trúc toán**: ảnh Taylor/mặt phẳng tiếp tuyến thuần toán (Bình chọn 24/11/2026, ghi chính thức trong `docs/hoi-dong/001-cau-truc-toan.md` ngày 10/12/2026). Triển khai sau khi monopole chạy được; hạt mang điện trong trường monopole để làm ứng viên ví dụ thứ ba.
 
 ## Quyết định đang chờ Bình chốt
 
-- Bước 3 của khuôn cấu trúc toán: đổi "đối chiếu gần đúng với giá trị thật" thành "phép kiểm tra", và viết monopole thẳng trước khi trừu tượng hoá khuôn code (đề xuất của Claude, 21/11/2026).
-- Ví dụ thứ hai để kiểm khuôn: ảnh Taylor thuần toán (Claude đề xuất, Muse đồng ý) hay hạt mang điện trong trường monopole.
-
-Hai mục này thuộc chủ đề đang mở trong `docs/hoi-dong/001-cau-truc-toan.md` — không tự quyết thay Bình.
+- Bước 3 của khuôn cấu trúc toán: đổi "đối chiếu gần đúng với giá trị thật" thành "phép kiểm tra", và viết monopole thẳng trước khi trừu tượng hoá khuôn code (đề xuất của Claude, 21/11/2026; Muse và Gemini đồng tình). Thuộc chủ đề đang mở trong `docs/hoi-dong/001-cau-truc-toan.md` — không tự quyết thay Bình.
+- V0.1 có thêm hạt mang điện làm đầu dò hay chỉ vẽ trường và quỹ đạo (`docs/thiet-ke-v0.1.md`, quyết định 1).
+- Giao diện đầu tiên 2D hay 3D (đề xuất 2D trước; `docs/thiet-ke-v0.1.md`, quyết định 3).
 
 ## Hội đồng góp ý
 
