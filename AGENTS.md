@@ -4,6 +4,8 @@
 
 App desktop mô phỏng đơn cực từ (magnetic monopole): dự án cá nhân của Bình (sinh viên năm 2 Vật lý Kỹ thuật, CTU), làm từ từ trong những năm đại học để học Python và vật lý. Không deadline — rảnh thì chạm một chút. Bình tự làm là chính; các AI chỉ đồng hành: góp ý thiết kế, phản biện, soát vật lý/code, gỡ rối — giữ phần tự làm và tự quyết cho Bình.
 
+Mục đích theo lời Bình (11/12/2026): app vừa là sân tập Python từ từ, vừa là nơi diễn đạt cấu trúc toán cho những gì đã nắm, monopole chỉ là hiện tượng mở màn. Nguyên tắc cổng: một mắt xích chỉ được đưa vào app sau khi Bình nắm xong; phần đang học đi đường riêng (chuỗi handoff, sổ còng) cho tới khi qua cổng. Code chạy đúng và phép kiểm tra khớp không tự nó chứng minh đã nắm; tiêu chí qua cổng do Bình tự định (chi tiết: `docs/hoi-dong/002-nhip-hoc-va-code.md`).
+
 Hồ sơ thiết kế nằm trong `docs/` (`docs/README.md` là mục lục). Trước khi làm bất cứ việc gì trong repo này, đọc `docs/README.md` và file hồ sơ liên quan.
 
 ## Quyết định đã khóa

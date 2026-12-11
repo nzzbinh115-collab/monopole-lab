@@ -29,6 +29,13 @@ Thi TN285 xong ngày 11/12/2026, Bình quay lại dự án và hỏi: dung hoà 
 - Ý kiến sẽ đổi nếu mục đích thật của app khác giả định: nếu app là phương tiện để hiểu monopole, nước 3 đáng cân nhắc lại; nếu app là sản phẩm còn chuỗi học là đường nghiên cứu riêng, hai đường ray tách rời hợp hơn. Claude hỏi Bình trường hợp nào đúng hơn.
 - Ý kiến không phụ thuộc ba điểm để mở (bước 3, hạt dò, 2D/3D).
 
+### Claude — cập nhật 2026-12-11, sau câu trả lời mục đích của Bình (thay cho đoạn điều kiện đảo ngược trong ý kiến trên)
+
+- Chữ "đã nắm" chứ không phải "đang học" làm ba mục đích khớp nhau, nếu có một cổng: một mắt xích chỉ được đưa vào app sau khi Bình nắm xong. Ở v0.1, monopole chỉ diễn đạt phần đã nắm (trường 1/r² và các phép kiểm tra), Dirac vẫn là nhãn giả định; chuỗi handoff đi đường riêng (sổ còng) cho tới khi qua cổng. Python tập ở những phần không cần cổng, như hàm B bây giờ, và sau này là ví dụ Taylor nếu Bình thấy mình đã nắm vững phần toán đó; mức nắm do Bình tự đánh giá.
+- Câu hỏi trả lại: "nắm" đo bằng gì. Handoff của chính Bình dặn không được giả định là đã hiểu; code chạy đúng và phép kiểm tra khớp dễ tạo cảm giác đã nắm, nhưng con số đúng chưa chứng minh giải thích được vì sao. Gợi ý cổng là "tự nói lại được mắt xích bằng lời trong một trang sổ còng, kể cả chỗ còn chưa hiểu", chứ không phải "code chạy". Tiêu chí cụ thể là của Bình, Claude chỉ nêu rủi ro.
+- Thứ tự: nước 1 vẫn hợp cho buổi đầu; nước 3 dùng được nếu thêm cổng này. Artifact ngoài phạm vi v0.1 (thế vectơ, Wu–Yang) vẫn cần Bình ghi quyết định mở rộng trong repo trước.
+- Gợi ý chép câu mục đích của Bình vào `AGENTS.md`, vì file đó mới ghi "học Python và vật lý" cùng cốt lõi cấu trúc toán, chưa có ý "chỉ diễn đạt cái đã nắm".
+
 ### Thư ký đối chiếu — Muse, 2026-12-11
 
 - Điểm hai nhánh độc lập ở v0.1 là điểm bắt đúng nhất, và nó sửa khung "một cái thang" thư ký nêu trước đó: cái thang khớp ở tầng panel cấu trúc toán về sau, còn lõi v0.1 thì gần như không cần chuỗi handoff. Đồng ý.
@@ -41,6 +48,7 @@ Thi TN285 xong ngày 11/12/2026, Bình quay lại dự án và hỏi: dung hoà 
 
 - [x] Mục đích thật của app — Bình trả lời ngày 2026-12-11: "vừa là sân tập Python từ từ, vừa là nơi diễn đạt cấu trúc toán cho những gì đã nắm, còn monopole chỉ là hiện tượng mở màn thôi". Tức không phải phương tiện để hiểu (việc hiểu diễn ra ở chuỗi handoff), cũng không phải sản phẩm tách rời: code là diễn đạt phần đã nắm, đi sau hiểu. Hệ quả: nước 3 ép artifact cho mắt xích chưa nắm là ngược nguyên tắc này; nước 1 khớp vì trường B là phần đã nắm.
 - [x] Chọn nước đi: nước 1 — code hàm B trong một buổi ngắn trước, xong quay lại mạch học; mỗi buổi một đường, không trộn code với học. Bình chốt ngày 2026-12-11.
+- [ ] Tiêu chí cổng "đã nắm": Claude gợi ý một trang sổ còng tự nói lại được mắt xích kể cả chỗ còn chưa hiểu; Bình chưa định tiêu chí của mình.
 
 ## Việc tiếp theo
 
