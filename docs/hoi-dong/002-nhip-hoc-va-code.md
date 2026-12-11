@@ -36,6 +36,13 @@ Thi TN285 xong ngày 11/12/2026, Bình quay lại dự án và hỏi: dung hoà 
 - Thứ tự: nước 1 vẫn hợp cho buổi đầu; nước 3 dùng được nếu thêm cổng này. Artifact ngoài phạm vi v0.1 (thế vectơ, Wu–Yang) vẫn cần Bình ghi quyết định mở rộng trong repo trước.
 - Gợi ý chép câu mục đích của Bình vào `AGENTS.md`, vì file đó mới ghi "học Python và vật lý" cùng cốt lõi cấu trúc toán, chưa có ý "chỉ diễn đạt cái đã nắm".
 
+### Claude — sửa ý 2026-12-11, sau khi Bình lo nguyên tắc "đã nắm" thành giới hạn
+
+- Nhận đề xuất cổng đã đánh giá thấp chi phí: câu hỏi "nắm hay chưa" lặp lại mỗi lần làm biến dự án chơi cho vui thành dự án có thủ tục; với dự án không deadline, ma sát kiểu đó dễ khiến bỏ dở hơn là giúp học.
+- Bỏ ý "cổng", thay bằng thứ nhẹ hơn: không chặn gì cả. Trong phạm vi v0.1 đã khoá, code tự do, không cần tự hỏi đã nắm chưa. Chỉ một chỗ đáng để ý: chữ giải thích hiện trong lớp cấu trúc toán chỉ nên khẳng định những gì Bình thực sự giải thích được, còn lại ghi thẳng "giả định" hoặc "đang học". Việc này làm một lần lúc viết dòng chữ đó, không phải mỗi lần code. Dirac ở v0.1 đã ghi là giả định của mô hình, tức Bình đã làm đúng kiểu này rồi.
+- Giữ lại một điểm ở mức "biết thì tốt" chứ không phải luật: code chạy đúng chưa chắc nghĩa là đã hiểu; handoff của chính Bình đã dặn vậy, Bình tự nhận ra khi cần, không cần ai kiểm tra thay.
+- Hỏi lại Bình: kiểu "không cổng, chỉ canh dòng chữ giải thích" đã nhẹ hơn chưa, hay vẫn còn chỗ nào gây cảm giác gò.
+
 ### Thư ký đối chiếu — Muse, 2026-12-11
 
 - Điểm hai nhánh độc lập ở v0.1 là điểm bắt đúng nhất, và nó sửa khung "một cái thang" thư ký nêu trước đó: cái thang khớp ở tầng panel cấu trúc toán về sau, còn lõi v0.1 thì gần như không cần chuỗi handoff. Đồng ý.
@@ -48,7 +55,7 @@ Thi TN285 xong ngày 11/12/2026, Bình quay lại dự án và hỏi: dung hoà 
 
 - [x] Mục đích thật của app — Bình trả lời ngày 2026-12-11: "vừa là sân tập Python từ từ, vừa là nơi diễn đạt cấu trúc toán cho những gì đã nắm, còn monopole chỉ là hiện tượng mở màn thôi". Tức không phải phương tiện để hiểu (việc hiểu diễn ra ở chuỗi handoff), cũng không phải sản phẩm tách rời: code là diễn đạt phần đã nắm, đi sau hiểu. Hệ quả: nước 3 ép artifact cho mắt xích chưa nắm là ngược nguyên tắc này; nước 1 khớp vì trường B là phần đã nắm.
 - [x] Chọn nước đi: nước 1 — code hàm B trong một buổi ngắn trước, xong quay lại mạch học; mỗi buổi một đường, không trộn code với học. Bình chốt ngày 2026-12-11.
-- [ ] Tiêu chí cổng "đã nắm": Claude gợi ý một trang sổ còng tự nói lại được mắt xích kể cả chỗ còn chưa hiểu; Bình chưa định tiêu chí của mình.
+- [x] Tiêu chí cổng "đã nắm": đã bỏ ý cổng. Bình lo nguyên tắc này thành giới hạn, Claude sửa ý thành nguyên tắc gắn nhãn (không chặn code, chỉ canh dòng chữ giải thích), Bình gật ngày 2026-12-11.
 
 ## Việc tiếp theo
 
