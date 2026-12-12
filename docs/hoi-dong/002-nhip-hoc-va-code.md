@@ -59,4 +59,4 @@ Thi TN285 xong ngày 11/12/2026, Bình quay lại dự án và hỏi: dung hoà 
 
 ## Việc tiếp theo
 
-- Buổi code hàm B đầu tiên, khi Bình sẵn sàng: dùng ba phép kiểm tra trong `docs/don-vi-dirac.md` (1/r² với mốc 165 T tại 1 nm và 41,1 T tại 2 nm, thông lượng không đổi, chặn chia cho 0 khi r → 0), viết trên Colab/điện thoại hoặc máy Windows tuỳ Bình, thư ký soát vật lý/code sau khi Bình viết xong. Chuỗi handoff tiếp tục riêng ở mắt xích vì sao B = ∇×A, cục bộ hay toàn cục.
+- Buổi code hàm B đầu tiên, khi Bình sẵn sàng: dùng ba phép kiểm tra trong `docs/don-vi-dirac.md` (1/r² với mốc 329 T tại 1 nm và 82,3 T tại 2 nm, thông lượng không đổi, chặn chia cho 0 khi r → 0; mốc đã sửa theo chủ đề 003 ngày 2026-12-12), viết trên Colab/điện thoại hoặc máy Windows tuỳ Bình, thư ký soát vật lý/code sau khi Bình viết xong. Chuỗi handoff tiếp tục riêng ở mắt xích vì sao B = ∇×A, cục bộ hay toàn cục.
