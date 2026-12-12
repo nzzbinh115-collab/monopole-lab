@@ -5,10 +5,10 @@ Thư mục này là bộ hồ sơ thiết kế của app desktop mô phỏng đ�
 ## Các file
 
 - `thiet-ke-v0.1.md` — bản nháp thiết kế v0.1: một monopole trong chân không, chỉnh g, cực Bắc/Nam, vận tốc, vị trí ban đầu; các hiện tượng vật chất (ion hoá, vòng cảm ứng, Meissner, sắt từ, plasma/silicon) cố ý hoãn.
-- `don-vi-dirac.md` — quy ước đơn vị điện tích từ (từ tích) đề xuất cho app: quy ước SI–weber, g_D = h/2e ≈ 2,07×10⁻¹⁵ Wb, B = g/(4πr²), kèm ba phép kiểm tra.
+- `don-vi-dirac.md` — quy ước đơn vị điện tích từ (từ tích) đã chốt cho app: quy ước SI–weber, g_D = h/e ≈ 4,14×10⁻¹⁵ Wb, B = g/(4πr²), kèm ba phép kiểm tra.
 - `cau-truc-toan.md` — ý thiết kế chốt ngày 21/11/2026: app phải hiện cả cấu trúc toán của hiện tượng (công thức tổng quát kèm hình, thay số cụ thể, đối chiếu gần đúng với giá trị thật), theo hai ảnh tham khảo kênh matheorems.
 - `genesis-thuc-te.md` — ghi chú kiểm chứng về app Genesis (cảm hứng giao diện): repo của họ chỉ chứa bản phát hành, phần mềm độc quyền, mã nguồn giữ riêng; chỉ học được ở mức quan sát bên ngoài.
-- `hoi-dong/` — phòng họp góp ý của các AI về dự án: `hoi-dong/README.md` là luật chơi, mỗi chủ đề bàn riêng một file (đang mở: `hoi-dong/001-cau-truc-toan.md` về khuôn cấu trúc toán, còn chờ chốt định nghĩa bước 3; `hoi-dong/002-nhip-hoc-va-code.md` về nhịp học và code, đã chốt nước code hàm B trước).
+- `hoi-dong/` — phòng họp góp ý của các AI về dự án: `hoi-dong/README.md` là luật chơi, mỗi chủ đề bàn riêng một file (đang mở: `hoi-dong/001-cau-truc-toan.md` về khuôn cấu trúc toán, còn chờ chốt định nghĩa bước 3; `hoi-dong/002-nhip-hoc-va-code.md` về nhịp học và code, đã chốt nước code hàm B trước; `hoi-dong/003-g-dirac-thua-so-hai.md` về g_D trong hồ sơ sai thừa số 2, chờ chốt sửa).
 
 ## Ảnh tham khảo
 
