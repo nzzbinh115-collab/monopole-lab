@@ -1,6 +1,6 @@
 # Thiết kế v0.1 — App mô phỏng đơn cực từ
 
-Ngày bắt đầu dự định: 2026-11-11. Đây là hồ sơ thiết kế, không phải code và không phải app hoàn chỉnh. Phạm vi v0.1 và quy ước đơn vị đã khóa trong `AGENTS.md`; file này đồng bộ lại ngày 2026-12-10 sau khi Gemini rà soát hồ sơ. Còn hai quyết định mở ở mục dưới; Bình tự quyết, Muse chỉ soát và phản biện.
+Ngày bắt đầu dự định: 2026-11-11. Đây là hồ sơ thiết kế, không phải code và không phải app hoàn chỉnh. Phạm vi v0.1 và quy ước đơn vị đã khóa trong `AGENTS.md`; file này đồng bộ lại ngày 2026-12-10 sau khi Gemini rà soát hồ sơ và cập nhật quyết định 3 ngày 2026-12-13. Còn một quyết định mở ở mục dưới; Bình tự quyết, Muse chỉ soát và phản biện.
 
 ## V0.1 làm gì — phạm vi đã khóa trong AGENTS.md
 
@@ -16,7 +16,7 @@ Ion hoá khi xuyên vật chất, dòng cảm ứng trong vòng dò, hiệu ứn
 
 1. (Còn mở) V0.1 chỉ vẽ trường và quỹ đạo, hay thêm một hạt mang điện làm đầu dò để nhìn thấy lực? Thêm đầu dò thì thú vị hơn, nhưng cũng thêm một mắt xích vật lý cần kiểm tra.
 2. (Đã chốt) Đơn vị điện tích từ: quy ước SI–weber, $g_D = h/e \approx 4{,}14\times10^{-15}\,\text{Wb}$, $B = g/(4\pi r^2)$. Chi tiết và giá trị kiểm tra ở `docs/don-vi-dirac.md`.
-3. (Còn mở) Giao diện đầu tiên là cửa sổ 2D đơn giản hay 3D? Đề xuất: 2D trước, vì lõi vật lý mới là phần cần kiểm tra ở v0.1.
+3. (Đã chốt 2026-12-13) Giao diện đầu tiên: **3D xoay được** ngay từ đầu (Bình chốt ngày 13/12/2026, không hạ xuống 2D theo đề xuất cũ).
 
 ## Tách lõi vật lý khỏi giao diện
 
