@@ -57,6 +57,14 @@ Thi TN285 xong ngày 11/12/2026, Bình quay lại dự án và hỏi: dung hoà 
 - [x] Chọn nước đi: nước 1 — code hàm B trong một buổi ngắn trước, xong quay lại mạch học; mỗi buổi một đường, không trộn code với học. Bình chốt ngày 2026-12-11.
 - [x] Tiêu chí cổng "đã nắm": đã bỏ ý cổng. Bình lo nguyên tắc này thành giới hạn, Claude sửa ý thành nguyên tắc gắn nhãn (không chặn code, chỉ canh dòng chữ giải thích), Bình gật ngày 2026-12-11.
 
+## Cập nhật 2026-12-12 đến 14 — buổi code đầu tiên và vụ nhịp nhanh
+
+- Tối 11/12 Bình tự gõ file code đầu tiên `thu_nghiem.py` trên Antigravity IDE (Python 3.12.10 có sẵn trên Surface 3), sáng 12/12 tự commit đầu tiên "tính g_D" (808305e), sửa g_D thành h/e và viết hàm `từ_trường(g, r)`, chiều 12/12 vẽ đồ thị B(r) bằng matplotlib (loglog, mốc 329,106 T tại 1 nm khớp hồ sơ). Ngày 13/12, học với Claude, Bình đi tiếp tới lưới 3D (meshgrid), trường mũi tên (quiver) trong `truong_3d.py` và thanh trượt n từ −3 đến 3 (`truong_3d_truot.py`); hình xoay trên Surface 3 bị lag, là dữ kiện phần cứng.
+- Bình tự nhận ra cơ chế nhớ của mình: lệnh nhớ được khi gắn với mục đích tự thân, nhớ theo công dụng; đi theo bước mẫu thì như làm bài theo mẫu, dựng lại từ đầu không nhớ hết lệnh. Bình lo một hồi sẽ thành chép code và thử nghiệm, hỏi học Python thế nào mới là học và khi nào dòng code là của mình.
+- Gemini (14/12): cách đặt câu hỏi của Bình ổn, nhịp code nhanh nên nỗi lo có cơ sở; chia file làm lõi vật lý–toán (tự gõ) và vỏ đồ họa (chép mẫu rồi chỉnh); đề xuất thang ba nấc tới "tự viết lại từ file trắng".
+- Claude (14/12): nhận lỗi nhịp đưa nhanh và đưa nguyên khối dán đè; đồng ý chia lõi/vỏ; phản biện thang ba nấc vì dễ thành cổng kiểm tra, trái nguyên tắc không cổng đã chốt; nấc "sửa có chủ đích và đoán trước kết quả" thì giữ, kèm thử nghiệm đổi 1/r² thành 1/r³ trong `từ_trường`, đoán trước mũi tên xa/gần và hướng, chạy đối chiếu rồi sửa lại.
+- Thư ký (14/12): hai ý kiến giao nhau ở nguyên tắc Bình đã chốt (không cổng, nhớ theo công dụng); tiêu chuẩn thực tế là đoán được kết quả trước khi chạy. Bình gật ghi cập nhật này vào chủ đề 002 ngày 14/12/2026.
+
 ## Việc tiếp theo
 
-- Buổi code hàm B đầu tiên, khi Bình sẵn sàng: dùng ba phép kiểm tra trong `docs/don-vi-dirac.md` (1/r² với mốc 329 T tại 1 nm và 82,3 T tại 2 nm, thông lượng không đổi, chặn chia cho 0 khi r → 0; mốc đã sửa theo chủ đề 003 ngày 2026-12-12), viết trên Colab/điện thoại hoặc máy Windows tuỳ Bình, thư ký soát vật lý/code sau khi Bình viết xong. Chuỗi handoff tiếp tục riêng ở mắt xích vì sao B = ∇×A, cục bộ hay toàn cục.
+- Chuỗi handoff tiếp tục riêng ở mắt xích vì sao B = ∇×A, cục bộ hay toàn cục. Phía code: Bình commit `truong_3d.py` và bản thanh trượt khi sẵn sàng giữ mốc; thử nghiệm 1/r³ của Claude là bài sửa có chủ đích để Bình tự chọn lúc làm.
